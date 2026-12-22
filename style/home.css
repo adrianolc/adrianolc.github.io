@@ -45,7 +45,8 @@ section {
     background: var(--bg-dark-blue);
 }
 
-section:nth-child(odd) {
+/* Alternate backgrounds: About (1) dark, Skills (2) variant, Experience (3) dark... */
+section:nth-of-type(even) {
     background: var(--bg-dark-blue-variant);
 }
 

@@ -3,7 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adriano Cordeiro - Senior Software Engineer</title>
+    <title>Adriano Cordeiro - Senior Software Engineer | Android, Kotlin & KMP</title>
+    <meta name="description" content="Adriano Cordeiro is a Senior Software Engineer and freelance mobile engineer with over a decade of experience building Android, Kotlin and Kotlin Multiplatform (KMP) apps.">
+    <meta name="author" content="Adriano Cordeiro">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://adrianolc.github.io/">
+    <link rel="icon" type="image/webp" href="/imgs/avatar_2.webp">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Adriano Cordeiro">
+    <meta property="og:title" content="Adriano Cordeiro - Senior Software Engineer | Android, Kotlin & KMP">
+    <meta property="og:description" content="Freelance mobile engineer building high-impact Android, Kotlin and Kotlin Multiplatform apps with clean architecture.">
+    <meta property="og:url" content="https://adrianolc.github.io/">
+    <meta property="og:image" content="https://adrianolc.github.io/imgs/avatar_2.webp">
+    <meta property="og:image:alt" content="Portrait of Adriano Cordeiro">
+    <meta property="og:locale" content="en_US">
+    <meta property="profile:first_name" content="Adriano">
+    <meta property="profile:last_name" content="Cordeiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Adriano Cordeiro - Senior Software Engineer">
+    <meta name="twitter:description" content="Freelance mobile engineer specializing in Android, Kotlin and Kotlin Multiplatform.">
+    <meta name="twitter:image" content="https://adrianolc.github.io/imgs/avatar_2.webp">
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://adrianolc.github.io/#person",
+                "name": "Adriano Cordeiro",
+                "url": "https://adrianolc.github.io/",
+                "image": "https://adrianolc.github.io/imgs/avatar_2.webp",
+                "jobTitle": "Senior Software Engineer",
+                "description": "Freelance mobile engineer specializing in Android, Kotlin and Kotlin Multiplatform (KMP).",
+                "worksFor": { "@type": "Organization", "name": "Stncl Solutions" },
+                "knowsAbout": ["Android", "Kotlin", "Kotlin Multiplatform", "Jetpack Compose", "SwiftUI", "iOS", "Mobile Architecture", "Clean Architecture", "CI/CD"],
+                "sameAs": [
+                    "https://www.linkedin.com/in/adriano-cordeiro-eng/",
+                    "https://github.com/adrianolc",
+                    "https://adrianolcx.itch.io/"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://adrianolc.github.io/#website",
+                "url": "https://adrianolc.github.io/",
+                "name": "Adriano Cordeiro",
+                "inLanguage": "en",
+                "publisher": { "@id": "https://adrianolc.github.io/#person" }
+            },
+            {
+                "@type": "ProfilePage",
+                "url": "https://adrianolc.github.io/",
+                "name": "Adriano Cordeiro - Senior Software Engineer",
+                "isPartOf": { "@id": "https://adrianolc.github.io/#website" },
+                "mainEntity": { "@id": "https://adrianolc.github.io/#person" }
+            }
+        ]
+    }
+    </script>
+
     <link rel="stylesheet" href="style/main.css" />
     <link rel="stylesheet" href="style/home.css" />
     <script src="https://kit.fontawesome.com/30a962be43.js" crossorigin="anonymous"></script>
@@ -11,7 +74,7 @@
 <body>
     <!-- Navigation -->
     <header>
-        <nav class="header">
+        <nav class="header" aria-label="Main navigation">
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skils">Skills</a></li>
@@ -22,6 +85,7 @@
         </nav>
     </header>
 
+    <main>
     <!-- About Section -->
     <section id="about" >
         <div class="container">
@@ -31,16 +95,16 @@
                     <h1>Adriano Cordeiro</h1>
                     <p class="description">Building high-impact mobile platforms with clean architecture. Specializing in Android, Kotlin and KMP.</p>
                     <div class="cta-buttons">
-                        <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" class="btn" target="_blank">
-                            <i class="fa-brands fa-square-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" class="btn" target="_blank" rel="noopener me" aria-label="LinkedIn profile">
+                            <i aria-hidden="true" class="fa-brands fa-square-linkedin"></i>
                         </a>
-                        <a href="https://github.com/adrianolc" class="btn" target="_blank">
-                            <i class="fa-brands fa-square-github"></i>
+                        <a href="https://github.com/adrianolc" class="btn" target="_blank" rel="noopener me" aria-label="GitHub profile">
+                            <i aria-hidden="true" class="fa-brands fa-square-github"></i>
                         </a>
                     </div>
                 </div>
                 <div class="hero-image-container">
-                    <img src="imgs/avatar_2.webp" />
+                    <img src="imgs/avatar_2.webp" alt="Portrait of Adriano Cordeiro" width="400" height="538" fetchpriority="high" />
                 </div>
             </div>
         </div>
@@ -177,7 +241,7 @@
                 </div>
 
                 <div class="text-links description">
-                    Previous roles at OLX Group (2018-2019) and Vaniday (2015-2017). Full history available on <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" target="_blank">LinkedIn.</a>
+                    Previous roles at OLX Group (2018-2019) and Vaniday (2015-2017). Full history available on <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" target="_blank" rel="noopener">LinkedIn.</a>
                 </div>
             </div>
         </div>
@@ -190,7 +254,7 @@
             <div class="project-container">
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="imgs/breev.webp" />
+                        <img src="imgs/breev.webp" alt="BREEV breathing app icon" width="512" height="512" loading="lazy" />
                     </div>
                     <div class="project-content">
                         <p class="description">
@@ -204,17 +268,17 @@
                             <span class="tag">iOS</span>
                         </div>
                         <div class="text-links">
-                            <a href="/breev/index.html" class="project-link">View Details →</a>
+                            <a href="/breev/" class="project-link">View BREEV details →</a>
                         </div>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="imgs/cover-c-lgtm.png" />
+                        <img src="imgs/cover-c-lgtm.png" alt="LGTM inc idle startup game cover art" width="630" height="500" loading="lazy" />
                     </div>
                     <div class="project-content">
                         <p class="description">
-                            LGTM inc, an idle startup game. Ship code, hire devs, raise money, try not to go broke.</br>
+                            LGTM inc, an idle startup game. Ship code, hire devs, raise money, try not to go broke.<br>
                             I've spent years watching startups up close as a developer, so I made an idle game about it. You start broke in a garage, push code until the MVP ships, then hire a team and try to talk investors into Seed money before payroll eats you alive.
                         </p>
                         <div class="project-tags">
@@ -229,7 +293,6 @@
                     </div>
                 </div>
             </div>
-            </div>
         </div>
     </section>
 
@@ -241,18 +304,20 @@
                 <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
             </div>
             <div class="contact-item">
-                <a href="mailto:adrianolcx@gmail.com" class="btn">
-                    <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:adrianolcx@gmail.com" class="btn" aria-label="Send an email">
+                    <i aria-hidden="true" class="fa-solid fa-envelope"></i>
                 </a>
-                <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" target="_blank" class="btn">
-                    <i class="fa-brands fa-square-linkedin"></i>
+                <a href="https://www.linkedin.com/in/adriano-cordeiro-eng/" target="_blank" rel="noopener me" class="btn" aria-label="LinkedIn profile">
+                    <i aria-hidden="true" class="fa-brands fa-square-linkedin"></i>
                 </a>
-                <a href="https://github.com/adrianolc" target="_blank" class="btn">
-                    <i class="fa-brands fa-square-github"></i>
+                <a href="https://github.com/adrianolc" target="_blank" rel="noopener me" class="btn" aria-label="GitHub profile">
+                    <i aria-hidden="true" class="fa-brands fa-square-github"></i>
                 </a>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
